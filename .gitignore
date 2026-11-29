@@ -1,0 +1,15 @@
+# Maven
+/target/
+
+# Local SQLite data
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
